@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-Paleblue: hsl(225, 100%, 94%);
+  --color-Brightblue: hsl(245, 75%, 52%);
+  --color-Verypaleblue: hsl(225, 100%, 98%);
+  --color-Desaturatedblue: hsl(224, 23%, 55%);
+  --color-Darkblue: hsl(223, 47%, 23%);
+  --color-Lavender: hsl(245, 68%, 65%);
+
+  --font-red-hat-display: "Red Hat Display", sans-serif;
+}
